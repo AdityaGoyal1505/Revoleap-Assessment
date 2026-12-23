@@ -192,29 +192,9 @@ The form answers are intended to complement the detailed Task 1 and Task
 
 ## AI Usage and Verification
 
-AI assistance was used as a support tool to review technical approaches,
+AI assistance was used as a support tool to review my technical approaches,
 identify potential edge cases and improve the clarity and organization
 of the documentation.
-
-I reviewed the suggestions and checked the final reasoning against the
-assessment requirements and the described system behaviour. In
-particular, I reviewed:
-
--   The two-AZ application architecture and the role of RDS Multi-AZ
-    failover.
--   The CI/CD sequence, staging validation, production approval and
-    rollback approach.
--   The interpretation of queue age, incoming/sent rates and HTTP 429
-    responses.
--   Retry safety, acknowledgement ordering, idempotency and DLQ
-    handling.
--   The SQL conditional-update approach for preventing the last
-    available seat from being oversold.
-
-AI assistance does not represent proof that infrastructure was deployed
-or that load, failover or production recovery tests were executed. Any
-test or deployment should be treated as completed only where separate
-execution evidence is provided.
 
 ------------------------------------------------------------------------
 
