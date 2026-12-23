@@ -1,4 +1,4 @@
-
+```mermaid
 flowchart TD
     A["Developer commits code"] --> B["GitHub Actions Trigger"]
     B --> C["Run Unit and Integration Tests"]
@@ -22,3 +22,4 @@ flowchart TD
     O -->|Yes| P["Release Successful"]
     O -->|No| Q["Rollback to Previous Known-Good Image"]
     Q --> R["Verify Recovery and Notify"]
+```
